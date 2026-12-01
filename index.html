@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="color-scheme" content="only light">
+  <meta name="supported-color-schemes" content="light only">
+  <meta name="darkreader-lock">
   <meta name="theme-color" content="#fbf6f2">
 
   <meta name="description" content="Portfólio de Nathália Almeida, profissional de Comunicação Digital: social media, design e marketing.">
@@ -1915,6 +1917,10 @@ html {
 /* Foto: sem contorno extra, moldura vazada como na referência */
 .hero-frame{background:transparent;}
 .hero-cutout{filter:none;}
+
+/* Sem modo escuro forçado */
+:root,html,body{color-scheme:only light !important;}
+@media (prefers-color-scheme:dark){:root{color-scheme:only light;}}
 </style>
 </head>
 
