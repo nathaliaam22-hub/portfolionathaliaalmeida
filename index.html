@@ -2,7 +2,9 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#fbf6f2">
 
   <meta name="description" content="Portfólio de Nathália Almeida, profissional de Comunicação Digital: social media, design e marketing.">
 
@@ -13,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>:root {
+  color-scheme: only light;
   --background: #fbf6f2;
   --foreground: #171717;
   --muted: #4a4541;
@@ -1730,6 +1733,125 @@ button.category-row {
     grid-template-columns: 1fr;
   }
 }
+
+html {
+  color-scheme: only light;
+  background: var(--background);
+}
+
+/* Ferramentas */
+.tools {
+  background: var(--pink);
+}
+
+.tools h2 span {
+  color: #5e5a6e;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(23, 23, 23, 0.25);
+  border-left: 1px solid rgba(23, 23, 23, 0.25);
+}
+
+.tool {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 46px;
+  padding: 24px 26px 28px;
+  border-right: 1px solid rgba(23, 23, 23, 0.25);
+  border-bottom: 1px solid rgba(23, 23, 23, 0.25);
+  transition: background 0.25s;
+}
+
+.tool:hover {
+  background: var(--accent);
+}
+
+.tool-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.72rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.tool-index {
+  font-weight: 700;
+  color: #4f6212;
+}
+
+.tool-tag {
+  padding: 5px 12px;
+  border: 1px solid rgba(23, 23, 23, 0.4);
+  border-radius: 999px;
+  font-size: 0.66rem;
+  letter-spacing: 1px;
+}
+
+.tool h3 {
+  font-family: var(--font-title);
+  font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+
+.tool p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+@media (max-width: 760px) {
+  .tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tool {
+    min-height: 150px;
+    gap: 22px;
+    padding: 18px 16px 20px;
+  }
+
+  .tool-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .tool h3 {
+    font-size: 1.35rem;
+  }
+
+  .tool p {
+    font-size: 0.78rem;
+  }
+
+  .tool:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Título de Programas em uma linha só */
+.tools .section-heading {
+  grid-template-columns: 1fr;
+}
+
+.tools h2 {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .tools h2 {
+    font-size: clamp(1.7rem, 8.4vw, 2.4rem);
+  }
+}
 </style>
 </head>
 
@@ -1769,7 +1891,6 @@ button.category-row {
 
         <div class="hero-actions">
           <a class="button button-dark" href="#projetos">Conheça meu trabalho ↘</a>
-          <a class="text-link" href="#sobre">Um pouco sobre mim ↗</a>
         </div>
       </div>
 
@@ -1781,7 +1902,6 @@ button.category-row {
           Comunicação &amp; Marketing
         </div>
 
-        <div class="hero-number">01 / CRIAR</div>
       </div>
 
       <div class="hero-bottom">
@@ -1838,7 +1958,6 @@ button.category-row {
             referências e ideias em projetos com identidade e propósito.
           </p>
 
-          <a class="text-link" href="#contato">Vamos criar algo juntas? ↗</a>
         </div>
       </div>
     </section>
@@ -1878,9 +1997,113 @@ button.category-row {
       </div>
     </section>
 
-    <section class="portfolio section" id="projetos">
+    <section class="tools section" id="ferramentas">
       <div class="section-label">
         <span>03</span>
+        <span>FERRAMENTAS</span>
+      </div>
+
+      <div class="section-heading">
+        <h2>Programas <span>que eu uso.</span></h2>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">01 /</span>
+            <span class="tool-tag">Design</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Photoshop</h3>
+            <p>Edição de imagem</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">02 /</span>
+            <span class="tool-tag">Design</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Illustrator</h3>
+            <p>Ilustração vetorial</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">03 /</span>
+            <span class="tool-tag">Fotografia</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Lightroom</h3>
+            <p>Tratamento de fotos</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">04 /</span>
+            <span class="tool-tag">Design</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Figma</h3>
+            <p>Interface e design</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">05 /</span>
+            <span class="tool-tag">Design</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Canva</h3>
+            <p>Peças gráficas</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">06 /</span>
+            <span class="tool-tag">Vídeo</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>CapCut</h3>
+            <p>Edição de vídeo</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">07 /</span>
+            <span class="tool-tag">Organização</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Office</h3>
+            <p>Word, Excel e PowerPoint</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">08 /</span>
+            <span class="tool-tag">Apoio</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>ChatGPT</h3>
+            <p>Inteligência artificial</p>
+          </div>
+        </div>
+        <div class="tool">
+          <div class="tool-top">
+            <span class="tool-index">09 /</span>
+            <span class="tool-tag">Apoio</span>
+          </div>
+          <div class="tool-bottom">
+            <h3>Claude</h3>
+            <p>Inteligência artificial</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="projetos">
+      <div class="section-label">
+        <span>04</span>
         <span>TRABALHOS SELECIONADOS</span>
       </div>
 
@@ -1912,7 +2135,7 @@ button.category-row {
 
     <section class="contact section" id="contato">
       <div class="section-label">
-        <span>04</span>
+        <span>05</span>
         <span>CONTATO</span>
       </div>
 
@@ -1935,13 +2158,6 @@ button.category-row {
             <a class="button button-light" href="https://www.linkedin.com/in/nath%C3%A1lia-almeida-a9b919204" target="_blank" rel="noopener noreferrer">
               Me encontre no LinkedIn ↗
             </a>
-          </div>
-
-          <div class="social-links">
-            <a href="https://wa.me/5527995288987" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
-            <a href="https://www.linkedin.com/in/nath%C3%A1lia-almeida-a9b919204" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-            <!-- Substitua o link do Instagram pelo seu perfil profissional -->
           </div>
         </div>
       </div>
