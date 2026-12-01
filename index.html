@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="color-scheme" content="only light">
-  <meta name="supported-color-schemes" content="light only">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
   <meta name="darkreader-lock">
-  <meta name="theme-color" content="#fbf6f2">
+  <meta name="theme-color" content="#fbf6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
 
   <meta name="description" content="Portfólio de Nathália Almeida, profissional de Comunicação Digital: social media, design e marketing.">
 
@@ -17,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@300;400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>:root {
-  color-scheme: only light;
+  color-scheme: light dark;
   --background: #fbf6f2;
   --foreground: #171717;
   --muted: #4a4541;
@@ -1737,7 +1738,7 @@ button.category-row {
 }
 
 html {
-  color-scheme: only light;
+  color-scheme: light dark;
   background: var(--background);
 }
 
@@ -1919,8 +1920,44 @@ html {
 .hero-cutout{filter:none;}
 
 /* Sem modo escuro forçado */
-:root,html,body{color-scheme:only light !important;}
-@media (prefers-color-scheme:dark){:root{color-scheme:only light;}}
+:root{color-scheme:light dark;}
+
+/* ===== Modo escuro (só quando o celular/computador está no escuro) ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121110;
+    --foreground: #f6f0ea;
+    --muted: #bdb3ab;
+    --line: #2f2b28;
+  }
+
+  /* Blocos coloridos mantêm a cor da paleta e o texto escuro, para dar contraste */
+  .services, .tools, .type-card, .example, .project-image,
+  .marquee, .floating-note, .button-accent, .tool:hover,
+  .accordion-trigger[aria-expanded="true"] {
+    --foreground: #171717;
+    --muted: #4a4541;
+    --line: #e8ddd6;
+    --white: #ffffff;
+  }
+
+  .services, .tools, .type-card, .example, .project-image,
+  .marquee, .floating-note, .button-accent, .tool:hover,
+  .accordion-trigger[aria-expanded="true"] { color: #171717; }
+
+  .intro h2 span, .section-heading h2 span, .portfolio-heading h2 span, .about h2 span { color: #9a94ad; }
+  .services h2 span, .tools h2 span, .type-card h2 span { color: #5e5a6e; }
+  .button-light { color: #171717; }
+  .logo span, .section-label span:first-child, .category-number, .editorial-number { color: var(--accent); }
+  .services .section-label span:first-child, .tools .section-label span:first-child { color: #4f6212; }
+
+  .button-dark { background: var(--accent); color: #171717; }
+  .button-dark:hover { background: #ffffff; }
+  .category-arrow { color: #171717; }
+  .contact { background: #1b1917; border-top: 1px solid var(--line); }
+  .hero-frame { border-color: var(--foreground); }
+  .site-header, header { background: var(--background); }
+}
 </style>
 </head>
 
